@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>BotBoard — Meeting Bot Manager</title>
+<style>
+  /* ── Miro tokens, dark adaptation (DESIGN-miro.md) ─────────────────────
+     Dark mode isn't defined in the spec (Known Gap), so surfaces are built
+     from the sanctioned dark tokens: primary/footer-bg #1c1c1e canvas,
+     on-dark / on-dark-muted text, button-on-dark (white pill) as the CTA.
+     Brand yellow stays reserved for the wordmark + timed tag chip. */
+  :root {
+    --brand-yellow: #ffd02f; --yellow-dark: #746019; --surface-yellow: #fff8e0;
+    --brand-blue: #5b76fe; --surface-featured: #f5f3ff;
+    --coral: #ff9999;
+    --canvas: #1c1c1e; --surface: #161618;
+    --card: #26262b; --field: #2c2c34;
+    --hairline: #34343c; --hairline-strong: #474751;
+    --ink: #ffffff; --slate: #c7cad5; --steel: #a5a8b5; --stone: #8e91a0; --muted: #6b6f7e;
+    --on-light: #1c1c1e;
+    --success: #00b473;
+    --r-sm: 6px; --r-md: 8px; --r-lg: 12px; --r-xl: 16px; --r-full: 9999px;
+    --s-xxs: 4px; --s-xs: 8px; --s-sm: 12px; --s-md: 16px; --s-lg: 20px; --s-xl: 24px; --s-xxl: 32px; --s-xxxl: 40px;
+    --font: "Roobert PRO", "Noto Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    font-family: var(--font);
+    background: var(--canvas); color: var(--ink);
+    font-size: 16px; line-height: 1.5; -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── Top navigation ─────────────────────────────────────────────────── */
+  .nav {
+    height: 64px; display: flex; align-items: center; gap: var(--s-sm);
+    padding: 0 var(--s-xxl); border-bottom: 1px solid var(--hairline);
+    position: sticky; top: 0; background: var(--canvas); z-index: 10;
+  }
+  .wordmark { display: flex; align-items: center; gap: var(--s-sm); }
+  .wordmark .mark {
+    width: 28px; height: 28px; border-radius: var(--r-sm);
+    background: var(--brand-yellow); color: var(--on-light);
+    display: grid; place-items: center; font-weight: 600; font-size: 16px;
+  }
+  .wordmark .name { font-weight: 500; font-size: 18px; letter-spacing: -0.2px; }
+  .nav .sub { color: var(--steel); font-size: 14px; margin-left: var(--s-xs); }
+
+  /* ── Layout ─────────────────────────────────────────────────────────── */
+  .container { max-width: 1120px; margin: 0 auto; padding: var(--s-xxl) var(--s-xl) var(--s-xxxl); }
+  .page-head { margin-bottom: var(--s-xl); }
+  .page-head h1 { font-size: 32px; font-weight: 500; line-height: 1.2; letter-spacing: -0.5px; margin: 0 0 var(--s-xxs); }
+  .page-head p { color: var(--steel); font-size: 16px; margin: 0; }
+
+  .layout { display: grid; grid-template-columns: minmax(360px, 420px) 1fr; gap: var(--s-xl); align-items: start; }
+  @media (max-width: 880px) { .layout { grid-template-columns: 1fr; } }
+
+  /* ── Cards ──────────────────────────────────────────────────────────── */
+  .card { background: var(--card); border: 1px solid var(--hairline); border-radius: var(--r-xl); padding: var(--s-xl); }
+  .card-title { font-size: 18px; font-weight: 500; line-height: 1.4; margin: 0 0 var(--s-lg); }
+
+  /* ── Form ───────────────────────────────────────────────────────────── */
+  .field { margin-bottom: var(--s-lg); }
+  .field > label { display: block; font-size: 14px; font-weight: 500; margin-bottom: var(--s-xs); }
+  .field .hint { color: var(--stone); font-size: 13px; font-weight: 400; }
+  input[type="text"], input[type="number"], input[type="password"] {
+    width: 100%; height: 44px; background: var(--field); color: var(--ink);
+    font-family: var(--font); font-size: 16px;
+    border: 1px solid var(--hairline-strong); border-radius: var(--r-md);
+    padding: var(--s-sm) var(--s-md);
+  }
+  input::placeholder { color: var(--muted); }
+  input:focus { outline: none; border: 2px solid var(--brand-blue); padding: calc(var(--s-sm) - 1px) calc(var(--s-md) - 1px); }
+
+  /* ── Pill toggle group ──────────────────────────────────────────────── */
+  .pills { display: inline-flex; gap: var(--s-xs); flex-wrap: wrap; }
+  .pill {
+    background: transparent; color: var(--steel);
+    font-family: var(--font); font-size: 14px; font-weight: 500;
+    border: 1px solid var(--hairline-strong); border-radius: var(--r-full);
+    padding: var(--s-xs) var(--s-md); cursor: pointer;
+  }
+  .pill[aria-pressed="true"] { background: var(--ink); color: var(--on-light); border-color: var(--ink); }
+  .conditional { margin-top: var(--s-sm); }
+  .hidden { display: none; }
+
+  /* ── Buttons ────────────────────────────────────────────────────────── */
+  .btn {
+    font-family: var(--font); font-size: 14px; font-weight: 500; line-height: 1.3;
+    border-radius: var(--r-full); padding: 12px 24px; cursor: pointer; border: 1px solid transparent;
+  }
+  /* button-on-dark: white pill, dark text — the sanctioned dark-surface CTA */
+  .btn-primary { background: var(--ink); color: var(--on-light); }
+  .btn-primary:active { background: var(--slate); }
+  .btn-primary:disabled { background: var(--hairline-strong); color: var(--stone); cursor: not-allowed; }
+  .btn-secondary { background: transparent; color: var(--ink); border: 1px solid var(--hairline-strong); }
+  .form-actions { display: flex; align-items: center; gap: var(--s-md); margin-top: var(--s-md); flex-wrap: wrap; }
+  .count-field { display: flex; align-items: center; gap: var(--s-xs); }
+  .count-field label { font-size: 14px; font-weight: 500; color: var(--steel); }
+  .count-field input { width: 72px; }
+
+  /* ── Status message ─────────────────────────────────────────────────── */
+  .status { font-size: 14px; }
+  .status.ok { color: var(--success); }
+  .status.err { color: var(--coral); }
+
+  /* ── Active bots ────────────────────────────────────────────────────── */
+  .bots-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: var(--s-md); gap: var(--s-md); }
+  .bots-head .card-title { margin: 0; }
+  .bots-scroll { max-height: 540px; overflow-y: auto; margin: 0 calc(-1 * var(--s-xs)); padding: 0 var(--s-xs); }
+  .bot-row {
+    display: flex; align-items: center; gap: var(--s-md);
+    padding: var(--s-sm) 0; border-bottom: 1px solid var(--hairline);
+  }
+  .bot-row:last-child { border-bottom: 0; }
+  .dot { width: 8px; height: 8px; border-radius: var(--r-full); background: var(--success); flex: none; align-self: flex-start; margin-top: 6px; }
+  .dot.working { animation: pulse 1.4s ease-in-out infinite; }
+  .dot.error { background: var(--coral); animation: none; }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+  .bot-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+  .bot-name { font-size: 16px; font-weight: 500; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .bot-status { font-size: 13px; color: var(--steel); min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .bot-status.error { color: var(--coral); }
+  .bot-meta { color: var(--steel); font-size: 13px; white-space: nowrap; align-self: flex-start; margin-top: 1px; }
+  .badge { font-size: 13px; font-weight: 600; border-radius: var(--r-full); padding: 4px 10px; white-space: nowrap; }
+  .badge-timed { background: var(--surface-yellow); color: var(--yellow-dark); }
+  .badge-end { background: var(--surface-featured); color: var(--on-light); }
+  .empty { color: var(--stone); font-size: 14px; padding: var(--s-lg) 0; text-align: center; }
+</style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="wordmark">
+      <div class="mark">B</div>
+      <div class="name">BotBoard</div>
+    </div>
+    <span class="sub">Meeting bot manager</span>
+  </nav>
+
+  <main class="container">
+    <div class="page-head">
+      <h1>Bot control panel</h1>
+      <p>Send muted, camera-off bots into a meeting you own, and watch them live.</p>
+    </div>
+
+    <div class="layout">
+      <!-- Left: configure -->
+      <section class="card">
+        <h2 class="card-title">New bot</h2>
+        <form id="bot-form">
+          <div class="field">
+            <label>Meeting source</label>
+            <div class="pills" id="source-pills">
+              <button type="button" class="pill" data-source="id" aria-pressed="true">ID + passcode</button>
+              <button type="button" class="pill" data-source="url" aria-pressed="false">Paste link</button>
+            </div>
+          </div>
+
+          <div id="id-fields">
+            <div class="field">
+              <label for="meetingId">Zoom meeting ID</label>
+              <input type="text" id="meetingId" placeholder="e.g. 7894227 2149" autocomplete="off" />
+            </div>
+            <div class="field">
+              <label for="password">Passcode <span class="hint">(optional)</span></label>
+              <input type="text" id="password" placeholder="Meeting passcode" autocomplete="off" />
+            </div>
+          </div>
+
+          <div id="url-fields" class="hidden">
+            <div class="field">
+              <label for="meetingUrl">Meeting link</label>
+              <input type="text" id="meetingUrl" placeholder="https://zoom.us/j/…  or  https://meet.google.com/…" autocomplete="off" />
+              <span class="hint">Zoom or Google Meet link.</span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>When should the bot leave?</label>
+            <div class="pills" id="exit-pills">
+              <button type="button" class="pill" data-exit="meeting_end" aria-pressed="true">When the meeting ends</button>
+              <button type="button" class="pill" data-exit="timed" aria-pressed="false">After a set time</button>
+            </div>
+            <div class="conditional hidden" id="duration-wrap">
+              <label for="duration" class="hint" style="display:block;margin:8px 0 4px;">Seconds to stay</label>
+              <input type="number" id="duration" min="1" value="120" style="max-width:180px;" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Bot name</label>
+            <div class="pills" id="name-pills">
+              <button type="button" class="pill" data-name="random" aria-pressed="true">Random</button>
+              <button type="button" class="pill" data-name="custom" aria-pressed="false">Custom</button>
+            </div>
+            <div class="conditional hidden" id="name-wrap">
+              <input type="text" id="customName" placeholder="e.g. Alex Patel" autocomplete="off" style="margin-top:8px;" />
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <div class="count-field">
+              <label for="count">Count</label>
+              <input type="number" id="count" min="1" max="10" value="1" />
+            </div>
+            <button type="submit" class="btn btn-primary" id="submit-btn">Add bot</button>
+            <span class="status" id="status"></span>
+          </div>
+        </form>
+      </section>
+
+      <!-- Right: monitor -->
+      <section class="card">
+        <div class="bots-head">
+          <h2 class="card-title" id="bots-title">Active bots</h2>
+          <button type="button" class="btn btn-secondary" id="clear-btn">Clear all</button>
+        </div>
+        <div class="bots-scroll" id="bots-list"></div>
+      </section>
+    </div>
+  </main>
+
+<script>
+  // ── State ─────────────────────────────────────────────────────────────
+  let sourceMode = "id";
+  let exitMode = "meeting_end";
+  let nameMode = "random";
+
+  // ── Pill toggle groups ──────────────────────────────────────────────
+  function bindPills(groupId, onChange) {
+    const group = document.getElementById(groupId);
+    group.querySelectorAll(".pill").forEach((pill) => {
+      pill.addEventListener("click", () => {
+        group.querySelectorAll(".pill").forEach((p) => p.setAttribute("aria-pressed", "false"));
+        pill.setAttribute("aria-pressed", "true");
+        onChange(pill.dataset);
+      });
+    });
+  }
+  bindPills("exit-pills", (d) => {
+    exitMode = d.exit;
+    document.getElementById("duration-wrap").classList.toggle("hidden", exitMode !== "timed");
+  });
+  bindPills("name-pills", (d) => {
+    nameMode = d.name;
+    document.getElementById("name-wrap").classList.toggle("hidden", nameMode !== "custom");
+  });
+  bindPills("source-pills", (d) => {
+    sourceMode = d.source;
+    document.getElementById("id-fields").classList.toggle("hidden", sourceMode !== "id");
+    document.getElementById("url-fields").classList.toggle("hidden", sourceMode !== "url");
+  });
+
+  // ── Helpers ───────────────────────────────────────────────────────────
+  function setStatus(msg, kind) {
+    const el = document.getElementById("status");
+    el.textContent = msg || "";
+    el.className = "status" + (kind ? " " + kind : "");
+  }
+  function buildMeetingUrl(id, pwd) {
+    const cleanId = id.replace(/\s+/g, "");
+    const base = "https://zoom.us/wc/join/" + encodeURIComponent(cleanId);
+    return pwd ? base + "?pwd=" + encodeURIComponent(pwd) : base;
+  }
+
+  // ── Add bot ─────────────────────────────────────────────────────────
+  document.getElementById("bot-form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+
+    let meetingUrl;
+    if (sourceMode === "url") {
+      meetingUrl = document.getElementById("meetingUrl").value.trim();
+      if (!meetingUrl) { setStatus("Paste a meeting link.", "err"); return; }
+    } else {
+      const id = document.getElementById("meetingId").value.trim();
+      if (!id) { setStatus("Enter a meeting ID.", "err"); return; }
+      const pwd = document.getElementById("password").value.trim();
+      meetingUrl = buildMeetingUrl(id, pwd);
+    }
+
+    let count = parseInt(document.getElementById("count").value, 10);
+    if (!count || count < 1) count = 1;
+    if (count > 10) count = 10;
+    document.getElementById("count").value = count;
+
+    const payload = { meetingUrl: meetingUrl, botCount: count, exitMode: exitMode };
+    if (exitMode === "timed") {
+      const d = parseInt(document.getElementById("duration").value, 10);
+      if (!d || d <= 0) { setStatus("Enter a positive number of seconds.", "err"); return; }
+      payload.duration = d;
+    }
+    if (nameMode === "custom") {
+      const n = document.getElementById("customName").value.trim();
+      if (!n) { setStatus("Enter a custom name or switch to Random.", "err"); return; }
+      payload.name = n;
+    }
+
+    const btn = document.getElementById("submit-btn");
+    btn.disabled = true;
+    setStatus("Dispatching…");
+    try {
+      const res = await fetch("/populate", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || "Request failed");
+      setStatus(data.message || "Dispatched.", "ok");
+      loadBots();
+    } catch (err) {
+      setStatus(err.message, "err");
+    } finally {
+      btn.disabled = false;
+    }
+  });
+
+  // ── Clear all ─────────────────────────────────────────────────────────
+  document.getElementById("clear-btn").addEventListener("click", async () => {
+    setStatus("Clearing…");
+    try {
+      const res = await fetch("/clear", { method: "POST" });
+      const data = await res.json();
+      setStatus(data.message || "Cleared.", "ok");
+      loadBots();
+    } catch (err) {
+      setStatus(err.message, "err");
+    }
+  });
+
+  // ── Active bots list ──────────────────────────────────────────────────
+  function fmtTime(iso) {
+    try { return new Date(iso).toLocaleTimeString(); } catch (e) { return ""; }
+  }
+  function render(bots) {
+    document.getElementById("bots-title").textContent = "Active bots (" + bots.length + ")";
+    const list = document.getElementById("bots-list");
+    if (!bots.length) { list.innerHTML = '<div class="empty">No bots running.</div>'; return; }
+    list.innerHTML = bots.map((b) => {
+      const badge = b.exitMode === "timed"
+        ? '<span class="badge badge-timed">' + b.duration + 's</span>'
+        : '<span class="badge badge-end">until meeting ends</span>';
+      // Dot: red on error, steady green once in the meeting, pulsing while working.
+      const inMeeting = /in meeting|left/i.test(b.status || "");
+      const dotClass = b.error ? "dot error" : (inMeeting ? "dot" : "dot working");
+      const statusText = b.status || "Starting…";
+      return '<div class="bot-row">'
+        + '<span class="' + dotClass + '"></span>'
+        + '<div class="bot-main">'
+        +   '<span class="bot-name">' + escapeHtml(b.name) + '</span>'
+        +   '<span class="bot-status' + (b.error ? ' error' : '') + '">' + escapeHtml(statusText) + '</span>'
+        + '</div>'
+        + badge
+        + '<span class="bot-meta">' + fmtTime(b.startedAt) + '</span>'
+        + '</div>';
+    }).join("");
+  }
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  }
+  async function loadBots() {
+    try {
+      const res = await fetch("/bots");
+      const data = await res.json();
+      render(data.bots || []);
+    } catch (e) { /* orchestrator may be momentarily unavailable */ }
+  }
+
+  loadBots();
+  setInterval(loadBots, 1500);
+</script>
+</body>
+</html>

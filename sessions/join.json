@@ -1,0 +1,390 @@
+{
+  "cookies": [
+    {
+      "name": "_GRECAPTCHA",
+      "value": "09AKhCRwgnDuDoTY-wT1bBQiNYPa94l-1GGQXNiSf8LmxvGUx80IsQLs0es1UI7ZpzhgNPWdeAV82qVHc5Pdcjabk",
+      "domain": "www.google.com",
+      "path": "/recaptcha",
+      "expires": 1797674644.344701,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_zm_ssid",
+      "value": "us04_c_R4tLG_7yRm-YV7lxim7pxQ",
+      "domain": ".zoom.us",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_zm_ctaid",
+      "value": "O5rhRxg-QKCNeNH2gBB1XA.1782118517799.2fe45cf574bdc179eb23efba132c66ac",
+      "domain": ".zoom.us",
+      "path": "/",
+      "expires": 1782125717.386354,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_zm_chtaid",
+      "value": "253",
+      "domain": ".zoom.us",
+      "path": "/",
+      "expires": 1782125717.386383,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_zm_mtk_guid",
+      "value": "a66f257e422048d8914d72c53887efd6",
+      "domain": ".zoom.us",
+      "path": "/",
+      "expires": 1816678517.386414,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_zm_wc_user",
+      "value": "1",
+      "domain": ".zoom.us",
+      "path": "/",
+      "expires": 1797677279.776739,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_zm_csp_script_nonce",
+      "value": "RepPUwk2S8Gqn5D23hx5Uw",
+      "domain": ".zoom.us",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_zm_visitor_guid",
+      "value": "03d4e9cd8af2423689c764b423dbe11b",
+      "domain": ".zoom.us",
+      "path": "/",
+      "expires": 1813654519.895324,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_zm_page_auth",
+      "value": "aw1_c_GLuW_GBVSh2dy3T5VCcMKQ",
+      "domain": ".zoom.us",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sp",
+      "value": "51c37c83-b8ac-4187-a1b5-3414fb10034b",
+      "domain": "us.telemetry.zoom.us",
+      "path": "/",
+      "expires": 1813661369.067534,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_zm_currency",
+      "value": "USD",
+      "domain": ".zoom.us",
+      "path": "/",
+      "expires": 1782205060.310704,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "cred",
+      "value": "4AC91D56097EE175893B3C294B3718F2",
+      "domain": "us04web.zoom.us",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_zm_fingerprint",
+      "value": "c5e3595ffe5a6e3fe7e6259913ee20ab",
+      "domain": ".zoom.us",
+      "path": "/",
+      "expires": 1813661281,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "cred",
+      "value": "3C3908DB17A12E723C15716E1DA931A7",
+      "domain": "us06web.zoom.us",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__cf_bm",
+      "value": "V.0a7xiRGek3ga2yb12vsNWlZ2ym7IF.cytAeoFE4gE-1782125276-1.0.1.1-Uxgyw3H9OtpRiIuQAGO6fjo3p8MdvYWvbeixO_xRl7imTPekTslnu0Aoo7EIE0SZ4XlkzkgMmH6TyPMGWEaAEm_2ZxNxIBOkPUIBBtlvyos",
+      "domain": ".us06web.zoom.us",
+      "path": "/",
+      "expires": 1782127076.208049,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__cf_bm",
+      "value": "PXBBfLnr3JLMSUzEwgHvQOEFoPzBitno8ijDXFwFxKQ-1782125278-1.0.1.1-Gqf7ZiRiF0T_xscY2lyagCUY63.2H6aQqnkHdiJc8h_aH2mY6h3hXmBGbB.MqYD28QfhJSdR_ODNrCJOkHUvjYsI6.3UuOs19di7j8mRREc",
+      "domain": ".zoom.us",
+      "path": "/",
+      "expires": 1782127078.45291,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_zm_cid2",
+      "value": "1%3BMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEPUdreWQqZ%2Fj2gv45vu%2B6BN21K1nddpxEzJxoYSbxAtbDb71KmanuARDupZHHupeNbfUYIeTvg7646A8hQxd%2B6A%3D%3D%3BMEFoeDVPMXpIQnhu%3BMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEk6dyDBvBUUOs%2BZ%2Bl%2BFwfHHjRHfbrmLM4bgr3SUvCop5aJ0ps3b26uLhgVydrBwqy6rpzbijNhk2A63O2NPC7KQ%3D%3D%3BErpijytA%2F7cCUjRIcbqLSGSWvCSAjvnPVtoyeQz4DpdNEegViVGS121UwSmXWHbd%2F9rTl%2B8GpA0mnOeB1dDZ7f0wCryXK2Hbr9NNwe665mPlnePAc3L5e%2BEeAMeTSidup7bAqvULR8k%3D",
+      "domain": ".zoom.us",
+      "path": "/",
+      "expires": 1816685279.776827,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_zm_wc_cdn_domain",
+      "value": "https://us06st1.zoom.us",
+      "domain": ".zoom.us",
+      "path": "/",
+      "expires": 1782139688,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_sp_ses.d1a3",
+      "value": "*",
+      "domain": "app.zoom.us",
+      "path": "/",
+      "expires": 1782127167,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "wc_info",
+      "value": "67109888%23612704%23mlLBr2yme6GQCjquCetqUQ%23%23Aisha%20Kim",
+      "domain": "app.zoom.us",
+      "path": "/",
+      "expires": 1782132552,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "cred",
+      "value": "7F9A119E5FBA7B04832BA902E61080A1",
+      "domain": "app.zoom.us",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_sp_id.d1a3",
+      "value": "2fa43c07-d586-4e6c-ba13-34dbc1a1a174.1782118527.2.1782125368.1782122821.84b413c3-c559-4a57-a4c9-15d1012c4cd6.d288681f-cc70-4500-843e-6c1f8d3a5e3d.d605e588-8c57-4188-a471-d3b1a8fc51b4.1782125327272.44",
+      "domain": "app.zoom.us",
+      "path": "/",
+      "expires": 1816685367.895563,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__cf_bm",
+      "value": "3S5eX5vRgQG8ZdeAaqsHYz21tBmzD3qXmYofgrGdAwA-1782125369-1.0.1.1-fx4ozYbumy460Vnmk10NpKDBt7DeGceZeemFOr.vdkH_eL.hv5rfVgd25LBXSYeSMc.WbrtM05OADLcCUqFzYRIiyq41S3h511lif1mdgRE",
+      "domain": ".us.telemetry.zoom.us",
+      "path": "/",
+      "expires": 1782127169.067764,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://app.zoom.us",
+      "localStorage": [
+        {
+          "name": "snowplowOutQueue_PWA-Client_logging_tracker_1782120869681_w4qdcvuoo_post2",
+          "value": "[]"
+        },
+        {
+          "name": "snowplowOutQueue_web-client-laplace2-database-laplace2_logging_post2",
+          "value": "[]"
+        },
+        {
+          "name": "snowplowOutQueue_PWA-Client_logging_tracker_1782122648511_4tzfpf6gu_post2",
+          "value": "[]"
+        },
+        {
+          "name": "snowplowOutQueue_PWA-Client_logging_tracker_1782121668320_mnwflcq4r_post2.expires",
+          "value": "1845193686345"
+        },
+        {
+          "name": "snowplowOutQueue_web-client-laplace2-database-laplace2_metrics_post2",
+          "value": "[]"
+        },
+        {
+          "name": "ZWFzeS1sb2NhbC1zdG9yYWdl",
+          "value": "e30"
+        },
+        {
+          "name": "_grecaptcha",
+          "value": "09AKhCRwgKXpjNp-UdhQiJNLkXiny_sblbQARXRfEgSEa-kjhab6GtC8HD5O9vHp5E-KU-kE4LtDwQZIgEAXPEhUnzabKaz3A_t5ptACtEU7xZPnPWtFBVL0yIisp6IcX4"
+        },
+        {
+          "name": "loglevel",
+          "value": "ERROR"
+        },
+        {
+          "name": "privateTest",
+          "value": ""
+        },
+        {
+          "name": "fe-whiteboard-dashboard__i18n__en-US",
+          "value": "{\"hash\":\"543c2300\",\"messages\":{\"en-US\":{\"common\":{\"create\":\"Create\",\"ok\":\"Ok\",\"yes\":\"Yes\",\"no\":\"No\",\"openBoard\":\"Open board\",\"name\":\"Name\",\"tableModified\":\"Modified\",\"collaborators\":\"Collaborators\",\"whoCanAccess\":\"Who can access\",\"withPermission\":\"With the permission\",\"remove\":\"Remove\",\"you\":\"(you)\",\"learnMore\":\"Learn more\",\"move\":\"Move\",\"send\":\"Send\",\"opened\":\"opened at {month} {day}, {year}\",\"open\":\"open\",\"openInARoom\":\"Open in a room\",\"changeOwner\":\"Change owner\",\"readMore\":\"Read more\",\"openInBrowser\":\"Open in browser\",\"openInNewTab\":\"Open in new tab\",\"all\":\"All\",\"recent\":\"Recent\",\"mine\":\"My\",\"shared\":\"Shared\",\"new\":\"New\",\"close\":\"Close\",\"leave\":\"Leave\",\"simpleStar\":\"Star\",\"simpleUnstar\":\"Unstar\",\"star\":\"Add to starred\",\"unstar\":\"Remove from starred\",\"leaveBoard\":\"Leave board\",\"unknownError\":\"Unknown error\",\"search\":\"Search\",\"link\":\"Link\",\"delete\":\"Delete\",\"deleteAll\":\"Delete all\",\"deleteForever\":\"Delete forever\",\"restore\":\"Restore\",\"restoreNew\":\"Remove from trash\",\"rename\":\"Rename\",\"freeze\":\"Lock\",\"unFreeze\":\"Unlock\",\"makeCopy\":\"Duplicate\",\"modified\":\"modified at {month} {day}, {year}\",\"owner\":\"Owner\",\"share\":\"Share\",\"cancel\":\"Cancel\",\"save\":\"Save\",\"done\":\"Done\",\"noChanges\":\"No changes\",\"discard\":\"Discard\",\"confirm\":\"Confirm\",\"view\":\"view\",\"viewer\":\"Viewer\",\"comment\":\"comment\",\"commenter\":\"Commenter\",\"coOwner\":\"Co-owner\",\"edit\":\"edit\",\"editor\":\"Editor\",\"titlePlaceholder\":\"Whiteboard title\",\"upgrade\":\"Upgrade plan\",\"viewOnly\":\"VIEW-ONLY\",\"nonCloud\":\"NON-CLOUD\",\"createNew\":\"Create a new whiteboard\",\"newWhiteboard\":\"New whiteboard\",\"hidden\":\"Hidden\",\"visible\":\"Visible\",\"templates\":\"Templates\",\"allTemplates\":\"All templates\",\"launchApp\":\"Launch Zoom App\",\"signOut\":\"SIGN OUT\",\"unlockAndOpen\":\"Unlock and open\"},\"inMeeting\":{\"starWbOption\":\"Star this whiteboard\",\"unstarWbOption\":\"Unstar this whiteboard\",\"starTempOption\":\"Star this template\",\"unstarTempOption\":\"Unstar this template\",\"starTemplateSuccess\":\"Template starred.\",\"unstarTemplateSuccess\":\"Template unstarred.\",\"orgTemplates\":\"My organization\",\"unableShareTitle\":\"Unable to share whiteboard\",\"unableShareDesc\":\"Only the board owner can share this board to a meeting. To share this board, ask the owner for sharing permission.\",\"alreadyShareTitle\":\"This board is already being shared\",\"alreadyShareDesc\":\"This board is currently being shared in a live collaboration meeting. Only one person can share the board at a time.\",\"commonError\":\"There was an issue loading the app\",\"createByYou\":\"Created by You\",\"createByOthers\":\"Created by {name}\",\"myTemplates\":\"My templates\",\"allTemplates\":\"All templates\",\"useTemplate\":\"Use template\",\"aboutTemplate\":\"About this template\",\"categories\":\"Categories\",\"preview\":\"Preview\",\"navAll\":\"All boards\",\"navMy\":\"My boards\",\"boardIsLocked\":\"Board is locked\",\"boardIsLockedTips\":\"This whiteboard is locked by the owner\",\"viewOnlyTooltip\":\"This is a collaboration whiteboard. You can only view this whiteboard.\",\"viewOnlyConfigTips\":\"You are not able to grant edit permission because you are in view-only access level.\",\"disableOutsideTips\":\"Please request your admin to enable collaboration on boards owned by users outside your organization.\"},\"empty\":{\"allTitle\":\"Create and collaborate\",\"allDesc\":\"It's time to make a masterpiece.\",\"mineTitle\":\"Create your first whiteboard\",\"mineDesc\":\"Keep it for you or easily share with your crew!\",\"othersTitle\":\"Did someone say teamwork?\",\"othersDesc\":\"When a whiteboard is shared with you, it will appear here.\",\"starredTitle\":\"Give important whiteboards a\",\"starredDesc\":\"This will help you find your most important whiteboards later.\",\"trashTitle\":\"Sometimes, it's nice to clear out and make some space for new ideas.\",\"trashDesc\":\"When you remove a whiteboard, it will appear here for 30 days.\"},\"templates\":{\"updateSuccess\":\"Template has been updated.\",\"deleteSuccess\":\"Template has been deleted.\"},\"privacy\":{\"desc\":\"© 2022 Zoom Video Communications, Inc. All rights reserved.\",\"btn\":\"Privacy & Legal Policies\"},\"retention\":{\"title\":{\"adminOnly\":\"{num} whiteboard(s) have been moved to trash by admin\",\"retentionOnly\":\"{num} whiteboards have been moved to trash due to <span class=\\\"retention-policy\\\">retention policy</span>\",\"retentionAndAdmin\":\"{num} whiteboards have been moved to trash due to <span class=\\\"retention-policy\\\">retention policy</span> and admin\",\"trashBtn\":\"Show whiteboards\"},\"tips\":\"<span class=\\\"retention-policy\\\">Retention Policy</span> has been enabled by your Admin.\",\"desc\":\"Your whiteboards are under the retention policy: Whiteboards unopened and unstarred by any user in {0} days will be moved to trash.\",\"days\":\"Moved to trash in {0} days\",\"autoRemove\":\"Auto-removed\",\"adminRemove\":\"Admin-removed\",\"filter\":\"Deleted in (days)\",\"deletedInDaysDesc\":\"deleted in {num} day(s)\"},\"title\":{\"whiteboards\":\"Whiteboards\",\"allWhiteboards\":\"All whiteboards\",\"myWhiteboards\":\"My whiteboards\",\"otherWhiteboards\":\"Shared with me\",\"starred\":\"Starred\",\"starredMeeting\":\"Shared in this meeting\",\"trash\":\"Trash\"},\"billing\":{\"plusTips\":\"Upgrade to Whiteboard Plus to use advanced features.\"},\"list\":{\"sharedInTheMeetingTips\":\"The whiteboards you shared during the meeting can be found here.\",\"lastAccessed\":\"Last accessed\",\"ownedByAnyone\":\"Owned by anyone\",\"ownedByMe\":\"Owned by me\",\"lastModified\":\"Last modified\",\"lastCreated\":\"Last created\",\"lockTips\":\"The whiteboard \\\"{name}\\\" locked by the owners.\",\"searchLabel\":\"Search by whiteboard name\",\"updateLabel\":\"Recently modified\",\"createLabel\":\"Date created\",\"ownerLabel\":\"Created by\",\"nameLabel\":\"Alphabetical\",\"frozenTips\":\"The whiteboard {0} is locked\",\"noResult\":\"No search result\",\"noData\":\"No data\",\"moveToTrash\":\"Move to trash\",\"trashHeader\":\"Whiteboards in trash are permanently deleted after {0} days\",\"trashMsg\":\"The whiteboard \\\"{0}\\\" is now in Trash\",\"restoreMsg\":\"Your whiteboard \\\"{0}\\\" has been restored\",\"unstarMsg\":\"Whiteboard unstarred.\",\"starMsg\":\"Whiteboard starred.\",\"leaveMsg\":\"You have left the whiteboard \\\"{0}\\\"\",\"expiredTips\":\"Token expired, please try it again\",\"recent\":{\"todayData\":\"Today\",\"weekData\":\"Earlier this week\",\"monthData\":\"Earlier this month\",\"yearData\":\"Earlier this year\",\"olderData\":\"Older\"},\"openInARoomWithName\":\"Open in {name} zoom room\",\"hasBeenLocked\":\"{name} has been locked\"},\"dialog\":{\"bulk\":{\"selectedNum\":\"{0} item(s) selected\",\"owner\":{\"desc\":\"Are you sure that you want to change the owner of {0} selected whiteboard(s)?\",\"label\":\"Change owner to\",\"confirm\":\"Change\",\"success\":\"You have changed the owner of selected whiteboard(s) success, new owner is {0}\"},\"moveToTrash\":{\"desc\":\"Are you sure that you want to move {0} selected whiteboard(s) to trash?\",\"success\":\"The selected whiteboard(s) are now in Trash\"},\"lock\":{\"desc\":\"Only the owners will be able to access {0} selected whiteboard(s)\",\"success\":\"Locked the whiteboard(s) success\"},\"unlock\":{\"desc\":\"All of the collaborators will be able to access {0} selected whiteboard(s)\",\"success\":\"Unlocked the whiteboard(s) success\"},\"restore\":{\"desc\":\"You can restore {0} selected whiteboard(s). All previous collaborators will be able to access these whiteboards once they are restored.\",\"success\":\"The selected whiteboard(s) have been restored\"},\"delete\":{\"title\":\"Delete whiteboard forever?\",\"desc\":\"You will not be able to restore any of {0} selected whiteboard(s) once they are deleted.\",\"success\":\"The selected whiteboard(s) have been deleted\"},\"star\":{\"title\":\"Add whiteboard to starred\",\"desc\":\"Are you sure that you want to add {0} selected whiteboard(s) to starred?\",\"success\":\"The selected whiteboard(s) have been added to starred\"},\"unStar\":{\"title\":\"Move whiteboard from starred\",\"desc\":\"Are you sure that you want to move {0} selected whiteboard(s) from starred?\",\"success\":\"The selected whiteboard(s) have been removed from starred\"},\"leave\":{\"desc\":\"You will not be able to access {0} selected whiteboard(s) once you leave them.\",\"success\":\"You have left the selected whiteboard(s)\"}},\"owner\":{\"title\":\"Change owner\",\"desc1\":\"For whiteboard - \\\"{0}\\\" .\",\"desc2\":\"New owner\",\"placeholder\":\"Name or email address\",\"confirmBtn\":\"Make the new owner\",\"success\":\"You have changed the owner of {0} success, new owner is {1}\"},\"upgrade\":{\"title\":\"Upgrade for unlimited access\"},\"share\":{\"title\":\"Invite to whiteboard\",\"pendingChange\":\"Pending changes...\",\"frozenTips\":\"You can't select this role because the whiteboard is locked\",\"coOwnerTips\":\"You can't add external user or channel as co-owner.\",\"basicTips\":\"You can't select this role because you are a whiteboard license limit user\",\"searchPlaceholder\":\"Search by name, channel, or enter email\",\"closeTips\":\"Discard unsaved changes?\",\"charNumTips\":\"Please enter at least {0} characters\",\"removeMsg\":\"{0} has been removed from \\\"{1}\\\"\",\"successOne\":\"{0} has been shared with {1}\",\"successMulti\":\"{0} has been shared with {1} new users\",\"successMultiCol\":\"{0} has been shared with {1} new collaborators\",\"successWithChannel\":\"{0} has been shared with {1} channel(s)\",\"successWithChannelAndUsers\":\"{0} has been shared with {1} new user(s) and {2} channel(s)\",\"normalExternalTips\":\"You have selected some users that do not belong to {0} organization\",\"advancedSetting\":{\"title\":\"Advanced sharing settings\",\"option1\":\"Users can share at or below their permission level\",\"option2\":\"Internal users can share with external users\",\"option2SSO\":\"Internal users can share with external users (including {name})\",\"option3\":\"External users can share\",\"tipsTitle\":\"Confirm sharing settings\",\"tipsDesc\":\"External users will no longer have whiteboard access and new external users cannot be invited.\",\"tipsDescSSO\":\"External users (including {name}) will no longer have whiteboard access and new external users cannot be invited.\",\"tipsBtn1\":\"Yes, disable external users\",\"tipsBtn2\":\"Back to settings\",\"cannotShareToExternal\":\"{0} cannot be shared with external users\",\"boardOwnerTips\":\"Board owner has disabled collaboration with users outside your organization.\",\"adminTips\":\"Admin has disabled collaboration with users outside your organization\"}},\"rename\":{\"tips\":\"The whiteboard name contains special characters that are not supported. Please remove them and try again.\",\"title\":\"Rename whiteboard\",\"success\":\"Renamed whiteboard \\\"{0}\\\", new name is \\\"{1}\\\"\"},\"link\":{\"title\":\"Whiteboard link\",\"copy\":\"Copy link\",\"updating\":\"Updating...\",\"saving\":\"Saving...\",\"restricted\":\"Invited only\",\"restrictedDesc\":\"Only invited user with the link can view\",\"sameAccount\":\"Anyone at {0}\",\"sameAccountDesc\":\"Anyone at {0} with this link can {1}\",\"anyone\":\"Anyone\",\"anyoneIncluding\":\"Anyone (including {0})\",\"anyoneDesc\":\"Anyone on the internet with this link can {0}\",\"copied\":\"Link {0} copied!\"},\"delete\":{\"titleOne\":\"Delete this whiteboard forever?\",\"titleMulti\":\"Delete all whiteboards forever?\",\"descOne\":\"You will not be able to restore this whiteboard once it is deleted.\",\"descMulti\":\"You will not be able to restore any of these whiteboards once they are deleted.\",\"success\":\"The whiteboard \\\"{0}\\\" has been deleted\",\"allSuccess\":\"All whiteboards on this page has been deleted\"},\"copy\":{\"title\":\"Duplicate whiteboard\",\"success\":\"The whiteboard \\\"{0}\\\" has been duplicated, new copied whiteboard is \\\"{1}\\\"\"},\"freeze\":{\"freezeSuccess\":\"Locked the whiteboard \\\"{0}\\\"\",\"unfreezeSuccess\":\"Unlocked the whiteboard \\\"{0}\\\"\"},\"restore\":{\"desc\":\"You can restore this whiteboard or make a copy for yourself. All previous collaborators will be able to access this whiteboard once it is restored.\",\"title\":\"Restore whiteboard\",\"copy\":\"Make a copy\",\"copyMessage\":\"A copy of your whiteboard has been made\"},\"leave\":{\"title\":\"Leave whiteboard\",\"desc\":\"You will not be able to access this whiteboard once you leave it.\"},\"lock\":{\"title\":\"Lock the whiteboard\",\"desc\":\"Only the owners will be able to access the whiteboard\",\"tips\":\"The locked whiteboard can not be shared to meetings. Do you still want to lock it?\"},\"unlock\":{\"title\":\"Unlock the whiteboard\",\"desc\":\"All of the collaborators will be able to access the whiteboard\",\"tips\":\"All collaborators will be able to access the whiteboard, and you can share it at meetings. Do you still want to unlock it?\"},\"boardConfig\":{\"ownershipTips\":\"Host will own the whiteboard\",\"title\":\"How do you want to open the board?\",\"permissionOptionEdit\":\"Collaborating\",\"permissionOptionEditDesc\":\"Meeting participants are granted edit permission.\",\"permissionOptionEditDescForWebinar\":\"Webinar panelists are granted edit permission.\",\"permissionOptionEditDescForHuddle\":\"Huddle panelists are granted edit permission.\",\"permissionOptionView\":\"Presenting\",\"permissionOptionViewDesc\":\"Meeting participants are granted view permission and the board is opened in presentation mode.\",\"permissionOptionViewDescForWebinar\":\"Webinar panelists are granted view permission and the board is opened in presentation mode.\",\"permissionOptionViewDescForHuddle\":\"Huddle panelists are granted view permission and the board is opened in presentation mode.\",\"accessAfterMeeting\":\"Allow persistent access to verified meeting participants after closing the whiteboard.\",\"accessAfterMeetingForWebinar\":\"Allow persistent access to verified webinar panelists after closing the whiteboard.\",\"accessAfterMeetingForHuddle\":\"Allow persistent access to verified huddle panelists after closing the whiteboard.\",\"lockedTips\":\"This whiteboard is currently locked. Opening the whiteboard will unlock it for all users with existing access.\",\"accessDisabledFromOwner\":\"Allow persistent access to verified meeting participants after closing the whiteboard is disabled due to the whiteboard owner’s settings.\",\"accessDisabledFromAdmin\":\"Allow persistent access to verified meeting participants after closing the whiteboard is disabled due to your admin’s settings.\",\"savingCloudDisabledTips\":\"Allow persistent access to verified meeting participants after closing the whiteboard is disabled due to host’s settings.\",\"accessDisabledFromOwnerForWebinar\":\"Allow persistent access to verified webinar panelists after closing the whiteboard is disabled due to the whiteboard owner’s settings.\",\"accessDisabledFromAdminForWebinar\":\"Allow persistent access to verified webinar panelists after closing the whiteboard is disabled due to your admin’s settings.\",\"savingCloudDisabledTipsForWebinar\":\"Allow persistent access to verified webinar panelists after closing the whiteboard is disabled due to host’s settings.\",\"accessDisabledFromOwnerForHuddle\":\"Allow persistent access to verified huddle panelists after closing the whiteboard is disabled due to the whiteboard owner’s settings.\",\"accessDisabledFromAdminForHuddle\":\"Allow persistent access to verified huddle panelists after closing the whiteboard is disabled due to your admin’s settings.\",\"savingCloudDisabledTipsForHuddle\":\"Allow persistent access to verified huddle panelists after closing the whiteboard is disabled due to host’s settings.\"}},\"bottomBanner\":{\"permissionLevel\":\"Permission level:\",\"addToEvent\":\"Add to event\",\"shareToChat\":\"Share to chat\"},\"signInBanner\":{\"content\":\"Let the collaboration begin!\",\"desc\":\"Sign in to save your work\",\"button\":\"Sign in\"},\"projects\":{\"tab\":\"Projects\"}}}}"
+        },
+        {
+          "name": "V0VCLUNMSUVOVF9NZWV0aW5nVXFpdWVJZA",
+          "value": "ZGRjOTUyY2YtMGNjYS00OGQzLThjNTItNDNmMjNkYjVlMGMw"
+        },
+        {
+          "name": "snowplowOutQueue_PWA-Client_logging_tracker_1782122648511_4tzfpf6gu_post2.expires",
+          "value": "1845194813265"
+        },
+        {
+          "name": "snowplowOutQueue_PWA-Client_logging_tracker_1782118860788_0t3ei4flq_post2",
+          "value": "[]"
+        },
+        {
+          "name": "bGFwbGFjZS1kZXZpY2UtaWQ=",
+          "value": "e9aba395-b40c-42d3-984f-1a68682ad704"
+        },
+        {
+          "name": "snowplowOutQueue_PWA-Client_logging_tracker_1782122442856_4mqhxyc1q_post2",
+          "value": "[]"
+        },
+        {
+          "name": "snowplowOutQueue_web-client-laplace2-database-laplace2_metrics_post2.expires",
+          "value": "1845197365587"
+        },
+        {
+          "name": "snowplowOutQueue_PWA-Client_logging_tracker_1782118707900_zwuiowtxl_post2",
+          "value": "[]"
+        },
+        {
+          "name": "snowplowOutQueue_PWA-Client_logging_tracker_1782125350879_iwy2mww17_post2",
+          "value": "[]"
+        },
+        {
+          "name": "snowplowOutQueue_PWA-Client_logging_tracker_1782125350879_iwy2mww17_post2.expires",
+          "value": "1845197358633"
+        },
+        {
+          "name": "snowplowOutQueue_PWA-Client_logging_tracker_1782118707900_zwuiowtxl_post2.expires",
+          "value": "1845190712644"
+        },
+        {
+          "name": "snowplowOutQueue_web-media-db-laplace2_logging_post2.expires",
+          "value": "1845197369073"
+        },
+        {
+          "name": "snowplowOutQueue_PWA-Client_logging_tracker_1782118860788_0t3ei4flq_post2.expires",
+          "value": "1845190878745"
+        },
+        {
+          "name": "snowplowOutQueue_web-media-db-laplace2_logging_post2",
+          "value": "[]"
+        },
+        {
+          "name": "wmscConnectivity",
+          "value": "{\"time\":1782122610413,\"result\":true}"
+        },
+        {
+          "name": "FACILITATION_TOOLS_DATA",
+          "value": "{\"inMenu\":[\"Activities\",\"Laser\",\"Presentation\",\"PrivateMode\",\"Timer\",\"Voting\",\"IndividualWhiteboard\",\"RecordClips\"],\"outOfMenu\":[]}"
+        },
+        {
+          "name": "snowplowOutQueue_PWA-Client_logging_tracker_1782121668320_mnwflcq4r_post2",
+          "value": "[]"
+        },
+        {
+          "name": "wb-toolbar-pined-list",
+          "value": "[\"pen\",\"SHAPE\",\"Line\",\"text\",\"stickynote\"]"
+        },
+        {
+          "name": "snowplowOutQueue_PWA-Client_logging_tracker_1782120869681_w4qdcvuoo_post2.expires",
+          "value": "1845192882930"
+        },
+        {
+          "name": "snowplowOutQueue_PWA-Client_logging_tracker_1782121436588_8knh76qkj_post2.expires",
+          "value": "1845193449252"
+        },
+        {
+          "name": "snowplowOutQueue_PWA-Client_logging_tracker_1782122442856_4mqhxyc1q_post2.expires",
+          "value": "1845194472769"
+        },
+        {
+          "name": "snowplowOutQueue_PWA-Client_logging_tracker_1782121436588_8knh76qkj_post2",
+          "value": "[]"
+        },
+        {
+          "name": "bGFwbGFjZS11dWlk",
+          "value": "08ce1610-c7ca-4919-8a22-acbe4c728d97"
+        },
+        {
+          "name": "em9vbS1sb2NhbC1zdG9yYWdl",
+          "value": "eyJaTV9WU0RLX0xPR19UUkFDS0lOR19JRFMiOiJXeUl4T0RVNVlUTTFOUzFoT0dNNExUUXpOV0V0WVRObE15MWpNRFU0T1ROaE1HRmlPR0lpTENJeU1qUXdNVEE0WkMwMVl6VmxMVFF4WW1RdFlqQTNNQzFtTXpSaE5UQXhOVGRpTjJVaUxDSXpOakZqWkdReVppMHpPVGxtTFRRMFpEWXRZV013TkMxaVpqZzVNbUk1TlROaE9HVWlMQ0l6WlRneVlUa3pNQzB6TkdZd0xUUTJaRGd0WVdObU5TMDFZbVZoTURZMk5tWmlNallpTENKaU1tSTFaV1JqTlMxbVpEWXhMVFF6TjJVdE9EVXhOQzA0Wm1aaFpUazNNVGM0T1RBaUxDSm1NbU0yT0dWa01TMHlZVGswTFRReFlXTXRZbU16TmkxbVpqQTBNMkkzWmpZeU1XRWlMQ0prWVRnNU5UQXlZeTB4WWpJeUxUUTFZelV0WVdZNFlpMDNaRFpsTnpJd05EazVOREFpWFE9PSIsIldFQkNMSUVOVF9ERVZJQ0VfSUQiOiJkNmMzMTAzYy04NTBkLTRlNTgtOWVkMy1lMzRlMDg3YWYwOWEifQ"
+        },
+        {
+          "name": "snowplowOutQueue_web-client-laplace2-database-laplace2_logging_post2.expires",
+          "value": "1845197366802"
+        }
+      ]
+    },
+    {
+      "origin": "https://www.google.com",
+      "localStorage": [
+        {
+          "name": "rc::a",
+          "value": "eTY3cjVxcTdyZDJo"
+        },
+        {
+          "name": "rc::f",
+          "value": "0aAD5oO35Y77-R04ewAy0yAwcYXs7btWB9KmEXw6Ktt9xJ2OcJx4YzhUIiPbmKjarR0CrJk0c"
+        }
+      ]
+    }
+  ]
+}

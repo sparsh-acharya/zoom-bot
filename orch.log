@@ -1,0 +1,15 @@
+Orchestrator listening on port 3000
+Spawning 1 bots → https://meet.google.com/gqz-bdix-ofu [exitMode: timed]
+[Quinn Nguyen] Navigating to meeting URL
+[Quinn Nguyen] Name set
+[Quinn Nguyen] Mic off
+[Quinn Nguyen] Camera off
+[Quinn Nguyen] Join clicked
+[Quinn Nguyen] ERROR: locator.waitFor: Target page, context or browser has been closed
+Call log:
+[2m  - waiting for getByRole('button', { name: /leave call/i }).first() to be visible[22m
+
+[Quinn Nguyen] DEBUG url: about:blank
+[Quinn Nguyen] DEBUG capture failed: page.title: Target page, context or browser has been closed
+[Quinn Nguyen] Browser closed — exited
+Bot "Quinn Nguyen" (1782041019597-dg40o) exited — code 1
