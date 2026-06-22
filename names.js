@@ -1,16 +1,16 @@
 // names.js — Random name pool utility. Generates unique human-sounding names per batch.
 
 const FIRST_NAMES = [
-  "Alex", "Jordan", "Morgan", "Taylor", "Casey", "Riley", "Jamie", "Avery",
-  "Quinn", "Cameron", "Drew", "Skyler", "Reese", "Parker", "Hayden", "Rowan",
-  "Sasha", "Devon", "Emerson", "Finley", "Harper", "Kendall", "Logan", "Marlow",
-  "Nico", "Priya", "Rohan", "Mei", "Diego", "Aisha",
+  "Aarav", "Vivaan", "Aditya", "Arjun", "Reyansh", "Karan", "Rohan", "Ishaan",
+  "Kabir", "Aryan", "Dhruv", "Krishna", "Rahul", "Siddharth", "Aniket", "Nikhil",
+  "Priya", "Ananya", "Diya", "Aanya", "Saanvi", "Ishita", "Kavya", "Riya",
+  "Meera", "Pooja", "Sneha", "Neha", "Aisha", "Tara",
 ];
 
 const LAST_NAMES = [
-  "Patel", "Chen", "Smith", "Garcia", "Kim", "Nguyen", "Johnson", "Lopez",
-  "Singh", "Khan", "Brown", "Martinez", "Davis", "Rossi", "Hassan", "Müller",
-  "Okafor", "Silva", "Tanaka", "Cohen",
+  "Sharma", "Verma", "Patel", "Gupta", "Singh", "Kumar", "Reddy", "Nair",
+  "Iyer", "Menon", "Rao", "Joshi", "Desai", "Mehta", "Chopra", "Malhotra",
+  "Bose", "Banerjee", "Chatterjee", "Pillai", "Kapoor", "Agarwal", "Mishra", "Naidu",
 ];
 
 // Returns a random "FirstName LastName" string.
